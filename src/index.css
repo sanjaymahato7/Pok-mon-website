@@ -1,0 +1,152 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    /* background-color: yellowgreen; */
+
+}
+html{
+    font-size: 62.5%;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+header h1{
+    font-size: 3rem;
+    text-align: center;
+    margin: 2rem;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+header input{
+
+    padding: .8rem;
+    font-size: 2rem;
+    font-weight: bolder;
+    background-color: #d9dbc9;
+    margin: 1rem 0rem;
+    border-radius: 1rem;
+  
+
+}
+.cards{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+
+
+}
+.pokcd{
+    width: 32vw;
+    height: 65vh;
+    border: .4rem solid black;
+    border-radius: 3rem;
+    margin: .6rem;
+    background-color: #b8e3a7;
+    
+}
+
+figure{
+    width: 30vw;
+    height: 32vh;
+    /* border: 1rem dotted red; */
+    border-radius: 100%;
+    display: grid;
+    place-items: center;
+    background-color: #c9e993;
+    
+}
+
+/* figure:before{
+    content: "";
+    background-color: #c82121;
+    z-index: -1;
+    opacity: 0.5;
+} */
+
+img{
+    width: 30vw;
+    height: 23vh;
+    object-fit:fill;
+    
+}
+/* .contant{
+    flex-direction: column;
+} */
+.pkname{
+    font-size: 2.2rem;
+    text-align: center;
+    text-transform: capitalize;
+}
+.heads{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    display: grid;
+    place-items: center;
+}
+.contant{
+    
+    width: 15rem;
+    height: auto;
+    text-align: center;
+    font-size: 2.2rem;
+    text-transform: capitalize;
+    /* border: .4rem solid gray; */
+    border-radius: 2rem;
+    background-color: rgb(80, 223, 80);
+    margin-top: 2rem;
+ 
+}
+.onect{
+    display: flex;
+    justify-content: space-around;
+    margin: 2rem;
+    text-transform: capitalize;
+}
+
+.onect1{
+      display: flex;
+    justify-content: space-around;
+    text-transform: capitalize;
+    margin: 1rem;
+      
+}
+footer{
+    width: 100vw;
+    height: 10vh;
+    background-color: #e3f0da;
+    display: grid;
+    place-items: center;
+}
+.ft{
+    font-size: 1rem;
+    font-weight: bold;
+}
+@media(max-width:768px){
+    html{
+        font-size: 40%;
+    }
+}
+@media(max-width:550px){
+    html{
+        font-size: 35%;
+    }
+    .pokcd{
+        width: 47vw;
+        height: 50vh;
+
+    }
+    .onect{
+        margin: 2rem;
+    }
+    figure{
+        width: 42vw;
+        display: grid;
+        place-items: center;
+    }
+}
